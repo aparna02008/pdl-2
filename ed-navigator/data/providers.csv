@@ -1,0 +1,6 @@
+county,pcp_accepting,urgent_care_open_late,telehealth_ready_pct
+Alpha,12,3,0.85
+Bravo,9,2,0.8
+Charlie,6,1,0.7
+Delta,4,1,0.6
+Echo,0,1,0.35
